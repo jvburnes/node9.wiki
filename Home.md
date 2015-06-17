@@ -1,4 +1,4 @@
-![Obligatory OS Mascot](http://cdn.shopify.com/s/files/1/0330/1809/products/image_32_grande.jpeg?v=1388647294)
+<a href="url"><img src="http://cdn.shopify.com/s/files/1/0330/1809/products/image_32_grande.jpeg?v=1388647294" align="left" height="48" width="48" ></a>
 # Welcome to the Node9 wiki!
 
 Node9 is a hosted, hybrid distributed OS based on Bell Labs Inferno and scripted in Lua.  It uses the LuaJIT virtual machine in place of Inferno's Dis VM and Limbo language.
