@@ -2,6 +2,6 @@
 ##Welcome to the Node9 wiki!
 Node9 is a hosted, hybrid distributed OS based on Bell Labs Inferno and scripted in Lua.  It uses the LuaJIT virtual machine in place of Inferno's Dis VM and Limbo language.
 
-[Current Status is Here:] [status]
+[Current Node9 Status] [status]
 
 [status]: https://github.com/jvburnes/node9/wiki/Status
