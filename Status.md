@@ -9,8 +9,8 @@ Both Linux and OSX 64 bit platforms appear to build and work according to the do
 corrections were required in the GCC link stage on Linux to get it working out of the box.   
 
 I did quite a bit of work this evening on getting the FreeBSD port operational.  Even though
-premake5 isn't available yet for FreeBSD, you can use the pre-generated makefiles from by
-build system on Linux.  Node9 on FreeBSD builds and starts, but there is some strangeness 
+premake5 isn't available yet for FreeBSD, you can use the pre-generated makefiles from my
+Linux build system.  Node9 on FreeBSD builds and starts, but there is some strangeness 
 causing kernel panics.  Once I attach a debugger it will probably become obvious.
 
 Hang in there.  Once I get FreeBSD ported, Net and Open should be fairly straightforward.
