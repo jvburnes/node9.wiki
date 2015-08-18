@@ -3,6 +3,10 @@
 
 Currently Node9 compiles and runs on OSX and Linux 64 x86_64 and is being enabled for native compilation on BSD and Windows with eventual cross-compilation to the Android NDK.  We appreciate your patience in these early days.  There are lot of platform build and functional changes being applied.
 
+Update: 08/17/2015
+
+Thanks for your patience.   I'm currently super-busy with a new job and in my spare time I have production duties on a film.  Other than that I'm working on an OS.  The instabilities in the BSD port are very likely related to the fact that the libuv and luajit sub projects were randomly choosing which compiler to use.  Also there were a few glitches in the call stack tracing in debug mode.  As soon as I get this fixed it should be easy to port to NetBSD and OpenBSD and (likely) DragonFly.  Stand by (again :)
+
 Update: 07/23/2015
 
 Both Linux and OSX 64 bit platforms appear to build and work according to the docs.  Some 
