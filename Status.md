@@ -6,7 +6,7 @@ Currently Node9 compiles and runs on OSX and Linux x86_64 and is being enabled f
 Update: 10/09/2015
 
 I've recently had a chance to perform some light debugging on the build process and apparently the problem
-is not that the libraries were being compiled on different compilers.  There's something hidden deep in probably the memory manager or in the sysreq queues that are corrupting the executable.  I'll track it down as soon as I get a couple of hours free to hook it up to a remote gdb target.
+is not that the libraries were being compiled on different compilers.  There's something hidden deep in probably the memory manager or in the sysreq queues that's corrupting the executable.  I'll track it down as soon as I get a couple of hours free to hook it up to a remote gdb target.
 
 Update: 08/17/2015
 
