@@ -1,4 +1,5 @@
 <img src="https://github.com/jvburnes/node9/blob/master/images/totoro-spirit.png" width="250" alt="Chibi">
+<br>
 | Character Name |
 | -------------- |
 | Chibi |
