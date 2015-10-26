@@ -3,6 +3,10 @@
 
 Currently Node9 compiles and runs on OSX and Linux x86_64 and is being enabled for native compilation on BSD and Windows with eventual cross-compilation to the Android NDK.  We appreciate your patience in these early days.  There are lot of platform build and functional changes being applied.
 
+Update: 10/26/2015
+
+Finally setup a full remote debug environment on FreeBSD using gdb, the gdb 'tty' command and 'socat'. Narrowed it down to a problem with byte buffer allocation.  Not sure why yet, but hopefully resolved soon and then we'll have FreeBSD.  After that I think I'll move onto getting more features in it.
+
 Update: 10/09/2015
 
 I've recently had a chance to perform some light debugging on the build process and apparently the problem
