@@ -1,6 +1,7 @@
 <img src="https://github.com/jvburnes/node9/blob/master/images/totoro-spirit.png" width="250" alt="Chibi">
-Chibi
-
+|Character Name|
+|--------------|
+|Chibi|
 ***
 
 ##Welcome to the Node9 wiki!
