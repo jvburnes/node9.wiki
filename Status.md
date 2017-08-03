@@ -3,6 +3,10 @@
 
 Currently Node9 compiles and runs on OSX and Linux x86_64 and is being enabled for native compilation on BSD and Windows with eventual cross-compilation to the Android NDK.  We appreciate your patience in these early days.  There are lot of platform build and functional changes being applied.
 
+Update: 08/03/2017
+
+Double Whoa.  Very long time.  Finally back in a place where I'm comfortable working on Node9 again.  First some cleanup on the build and sources.  Something changed recently that broke the 'OBJTYPE' setting in the premake file.   I fixed it and it's building again.  Apparently there is a deprecation in BSD style defines that generates a lot of warning noise, but it doesn't affect the build.   With a little luck I'll keep adding patches to get it up to snuff.
+
 Update: 04/22/2016
 
 Whoa.  Long time since I touched my project.  Bad developer, no caffeine.  No, I'm not going to stop this project, but I left my job (first time in 30 years), found a new one at Level 3 and I'm in the middle of
