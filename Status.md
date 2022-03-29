@@ -1,5 +1,4 @@
-
-###Current Status
+# Current Status
 
 Currently Node9 compiles and runs on OSX and Linux x86_64 and is being enabled for native compilation on BSD and Windows with eventual cross-compilation to the Android NDK.  We appreciate your patience in these early days.  There are lot of platform build and functional changes being applied.
 
@@ -16,7 +15,7 @@ sophisticated cloud command and control OS now.
 
 Update: 10/26/2015
 
-Finally setup a full remote debug environment on FreeBSD using gdb, the gdb 'tty' command and 'socat'. Narrowed it down to a problem with byte buffer allocation.  Not sure why yet, but hopefully resolved soon and then we'll have FreeBSD.  After that I think I'll move onto getting more features in it.
+Finally set up a full remote debug environment on FreeBSD using gdb, the gdb 'tty' command and 'socat'. Narrowed it down to a problem with byte buffer allocation.  Not sure why yet, but hopefully resolved soon and then we'll have FreeBSD.  After that, I think I'll move on to getting more features in it.
 
 Update: 10/09/2015
 
@@ -25,7 +24,7 @@ is not that the libraries were being compiled on different compilers.  There's s
 
 Update: 08/17/2015
 
-Thanks for your patience.   I'm currently super-busy with a new job and in my spare time I have production duties on a film.  Other than that I'm working on an OS.  The instabilities in the BSD port are very likely related to the fact that the libuv and luajit sub projects were randomly choosing which compiler to use.  Also there were a few glitches in the call stack tracing in debug mode.  As soon as I get this fixed it should be easy to port to NetBSD and OpenBSD and (likely) DragonFly.  Stand by (again :)
+Thanks for your patience.   I'm currently super-busy with a new job and in my spare time I have production duties on a film.  Other than that I'm working on an OS.  The instabilities in the BSD port are very likely related to the fact that the libuv and luajit sub-projects were randomly choosing which compiler to use.  Also, there were a few glitches in the call stack tracing in debug mode.  As soon as I get this fixed it should be easy to port to NetBSD and OpenBSD and (likely) DragonFly.  Stand by (again :)
 
 Update: 07/23/2015
 
@@ -39,7 +38,7 @@ causing kernel panics.  Once I attach a debugger it will probably become obvious
 
 Hang in there.  Once I get FreeBSD ported, Net and Open should be fairly straightforward.
 
-Then comes Windows.  That will be at least a couple days work.
+Then comes Windows.  That will be at least a couple days' work.
 
 Update: 06/28/2015
 
